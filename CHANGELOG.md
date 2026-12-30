@@ -9,6 +9,7 @@ such changes are listed under **Changed**). The version of the project is the `v
 ## [Unreleased]
 
 ### Added
+- [connective](https://github.com/zerocost-dev/connective) settings: `cnv version`, `cnv build`, `cnv test`, `cnv dist`.
 - `MBEDTLS_CPP_SHARED` (default ON) and `MBEDTLS_CPP_INSTALL` (default ON): a consumer that links Mbed TLS privately
   can build it static and leave it out of its own install.
 

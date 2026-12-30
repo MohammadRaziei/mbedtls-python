@@ -92,3 +92,7 @@ repair-wheel-command = ""
 testpaths = ["tests"]
 addopts = ["-v", "--tb=short"]
 faulthandler_timeout = 120
+
+# Version, build, test and dist commands: https://github.com/zerocost-dev/connective (`cnv version`, `cnv test`, ...).
+[tool.connective]
+schema = 1
