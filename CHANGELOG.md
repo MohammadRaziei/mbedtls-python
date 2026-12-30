@@ -8,6 +8,16 @@ such changes are listed under **Changed**). The version of the project is the `v
 
 ## [Unreleased]
 
+### Added
+- `MBEDTLS_CPP_SHARED` (default ON) and `MBEDTLS_CPP_INSTALL` (default ON): a consumer that links Mbed TLS privately
+  can build it static and leave it out of its own install.
+
+### Fixed
+- Used as a dependency inside another scikit-build-core build, the project no longer behaves as if it were building
+  its own wheel.
+- A clone without submodules fetches the pinned Mbed TLS submodule at configure time.
+- The include path and define of the alt threading layer now travel with the Mbed TLS targets to the consumer.
+
 ## [0.3.1] - 2026-11-09
 
 ### Added
